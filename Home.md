@@ -1,6 +1,6 @@
 # Microsoft Genomics Execution Script
 
-The Microsoft Genomics team has created a method to execute the original binary files used in the Microsoft Genomics service.
+The Microsoft Genomics team has created a method to execute the original binary files used in the Microsoft Genomics service.  You should pre-create a user-assigned managed identity in a resource group, and give it `Storage Blob Data Contributor` access to your storage account.  Then when you execute the script, it will create a new VM in a new resource group, and use that identity to access storage.  When the work is done, the VM will automatically delete its own resource group.
 
 ---
 
