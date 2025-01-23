@@ -66,7 +66,7 @@ The Microsoft Genomics team has created a method to execute the original binary 
 1. Pre-create a user-assigned managed identity in a separate resource group for re-use between executions.  
    Grant the identity the `Storage Blob Data Contributor` role on your storage account.
 2. Clone this repository.
-3. Execute the `run-on-azure-vm.sh` script, replacing `<YOUR-STORAGE-ACCOUNT>` with your storage account name:
+3. Execute the `run-on-azure-vm.sh` script, replacing the script parameters accordingly:
 
 ```bash
 ./run-on-azure-vm.sh westus msgen2025 Standard_D64d_v5 msgen2025-vm msgen2025-identity msgen2025-uamidentity https://<YOUR-STORAGE-ACCOUNT>.blob.core.windows.net/inputs/1.fq.gz https://<YOUR-STORAGE-ACCOUNT>.blob.core.windows.net/inputs/2.fq.gz https://<YOUR-STORAGE-ACCOUNT>.blob.core.windows.net/outputs
