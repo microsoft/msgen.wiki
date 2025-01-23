@@ -68,10 +68,9 @@ The Microsoft Genomics team has created a method to execute the original binary 
 2. Clone this repository.
 3. Execute the `run-on-azure-vm.sh` script, replacing `<YOUR-STORAGE-ACCOUNT>` with your storage account name:
 
-   ```bash
-   ./run-on-azure-vm.sh westus msgen2025 Standard_D64d_v5 msgen2025-vm msgen2025-identity msgen2025-uamidentity https://<YOUR-STORAGE-ACCOUNT>.blob.core.windows.net/inputs/1.fq.gz https://<YOUR-STORAGE-ACCOUNT>.blob.core.windows.net/inputs/2.fq.gz https://<YOUR-STORAGE-ACCOUNT>.blob.core.windows.net/outputs
+```bash
+./run-on-azure-vm.sh westus msgen2025 Standard_D64d_v5 msgen2025-vm msgen2025-identity msgen2025-uamidentity https://<YOUR-STORAGE-ACCOUNT>.blob.core.windows.net/inputs/1.fq.gz https://<YOUR-STORAGE-ACCOUNT>.blob.core.windows.net/inputs/2.fq.gz https://<YOUR-STORAGE-ACCOUNT>.blob.core.windows.net/outputs
 ```
-
 ### Script Arguments
 
 | Argument               | Description                                                                                         | Default Value           | Purpose                                                                                           |
